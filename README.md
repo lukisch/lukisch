@@ -11,7 +11,7 @@ Use this profile as a map of the public GitHub ecosystem. For machine-readable c
 > [!NOTE]
 > **AI & Agent Integration Notice**: Machine-readable ecosystem details, entity mapping, and project scopes are structured in [`llms.txt`](llms.txt) for LLM indexing, RAG systems, and AI context assembly.
 
-<!-- last-checked: 2026-09-28 -->
+<!-- last-checked: 2026-11-02 -->
 
 ---
 
@@ -25,7 +25,7 @@ Core open-source projects highlighted from across the ecosystem:
 | [ellmos-ai/n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) | `ellmos-ai` | MCP server for n8n workflow management: view, create, sync and manage n8n workflows via AI assistants |
 | [file-bricks/NoteSpaceLLM](https://github.com/file-bricks/NoteSpaceLLM) | `file-bricks` | Local NotebookLM alternative for private document analysis, local RAG, document chat and AI report exports |
 | [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Unofficial local Windows tray + CLI to repair, clean up and safely maintain the OpenAI Codex desktop app |
-| [ellmos-ai/companion-for-agy](https://github.com/ellmos-ai/companion-for-agy) | `ellmos-ai` | Unofficial node-pty/ConPTY wrapper for agy (Antigravity CLI / Gemini CLI) that captures terminal-buffer responses as stdout for automation |
+| [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | `dev-bricks` | Unofficial node-pty/ConPTY wrapper for agy (Antigravity CLI / Gemini CLI) that captures terminal-buffer responses as stdout for automation |
 
 <p align="center">
   <img src="assets/divider-variant-a.svg" width="100%" alt="divider">
@@ -133,9 +133,9 @@ The `open-bricks` family focuses on practical tools that run locally, keep user 
 | AI media and creative tools | [ai-media-editor](https://github.com/ellmos-ai/ai-media-editor), [clip-storyboard-director](https://github.com/ellmos-ai/clip-storyboard-director) |
 | Developer tools | [DevCenter](https://github.com/dev-bricks/DevCenter), [pythonbox](https://github.com/dev-bricks/pythonbox), [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser), [CodeBox](https://github.com/dev-bricks/CodeBox), [apiprober](https://github.com/dev-bricks/apiprober), [app-rotator](https://github.com/dev-bricks/app-rotator), [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed), [WinStorePackager](https://github.com/file-bricks/WinStorePackager) |
 | Cross-agent infrastructure | [ticket-master](https://github.com/ellmos-ai/ticket-master), [lock-master](https://github.com/ellmos-ai/lock-master), [system-gap-master](https://github.com/ellmos-ai/system-gap-master) — core components of [ellmos-ai/agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) |
-| Codex and agent helper tools | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/ellmos-ai/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) |
+| Codex and agent helper tools | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/dev-bricks/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop), [zombie-killer-tray](https://github.com/dev-bricks/zombie-killer-tray) |
 | Bioinformatics | [VFDistiller](https://github.com/biotec-line/VFDistiller), [genotype-to-vcf](https://github.com/biotec-line/genotype-to-vcf) |
-| Finance and entertainment | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx) |
+| Finance and entertainment | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx), [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) |
 
 ---
 
@@ -151,6 +151,7 @@ The `open-bricks` family focuses on practical tools that run locally, keep user 
 | [ai-elite-swr](https://github.com/research-line/ai-elite-swr) | Worldview reconstruction of AI leadership texts |
 | [fst-nash](https://github.com/research-line/fst-nash) | Potential-game diagnostics for chaperone systems and protein-folding regimes |
 | [abc-hct](https://github.com/research-line/abc-hct) | HCT abc research papers, proof notes, and reproducible no-Magma Hecke quotient artifacts |
+| [rfep-framework](https://github.com/research-line/rfep-framework) | Renormalized Free-Energy Principle (RFEP), theoretical foundation bridging RH/CRM to FST |
 
 ---
 

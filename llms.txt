@@ -5,7 +5,7 @@ Canonical profile:
 - Profile repository: https://github.com/lukisch/lukisch
 - ORCID: https://orcid.org/0009-0005-7296-1534
 - Legal notice: https://um-bruch.org/impressum/
-- Last checked: 2026-09-28
+- Last checked: 2026-11-02
 
 Short description:
 Lukas Geiger is an independent researcher and developer building local-first AI tools, Model Context Protocol servers, desktop software, and reproducible research code.
@@ -31,7 +31,7 @@ Main GitHub ecosystem:
 - entertain-and-more: Small games and AI-assisted entertainment experiments.
 - assistassets-ai: Local-first software assistants, desktop software with assistive functions, starting with FinancialProof for finance-oriented evidence review.
 - lukisch: Four direct public repositories: Awesome-LLM, awesome-mcp-servers, awesome-phone-call-agents, and impressum.
-- Public owner readback on 2026-09-28: five non-archived public repositories including this profile; private or unlisted repositories are omitted.
+- Public owner readback on 2026-11-02: five non-archived public repositories including this profile; private or unlisted repositories are omitted.
 
 Representative projects:
 - ellmos: https://github.com/ellmos-ai/ellmos
@@ -71,8 +71,9 @@ Representative projects:
 - DevCenter: https://github.com/dev-bricks/DevCenter
 - CodeBox: https://github.com/dev-bricks/CodeBox
 - apiprober: https://github.com/dev-bricks/apiprober
-- companion-for-agy: https://github.com/ellmos-ai/companion-for-agy
+- companion-for-agy: https://github.com/dev-bricks/companion-for-agy
 - safe-start-for-codex: https://github.com/dev-bricks/safe-start-for-codex
+- zombie-killer-tray: https://github.com/dev-bricks/zombie-killer-tray
 - VFDistiller: https://github.com/biotec-line/VFDistiller
 - genotype-to-vcf: https://github.com/biotec-line/genotype-to-vcf
 - VerordnungsAmpel: https://github.com/um-bruch/verordnungsampel
@@ -82,9 +83,11 @@ Representative projects:
 - locuterra: https://github.com/um-bruch/locuterra
 - fst-nash: https://github.com/research-line/fst-nash
 - abc-hct: https://github.com/research-line/abc-hct
+- rfep-framework: https://github.com/research-line/rfep-framework
 - FinancialProof: https://github.com/assistassets-ai/FinancialProof
 - ChatAndChess: https://github.com/entertain-and-more/ChatAndChess
 - rpx: https://github.com/entertain-and-more/rpx
+- KlangpultLight: https://github.com/entertain-and-more/KlangpultLight
 - Awesome-LLM: https://github.com/lukisch/Awesome-LLM
 - awesome-mcp-servers: https://github.com/lukisch/awesome-mcp-servers
 - impressum: https://github.com/lukisch/impressum

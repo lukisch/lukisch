@@ -11,7 +11,7 @@ Dieses Profil dient als Übersicht und Wegweiser durch das öffentliche GitHub-�
 > [!NOTE]
 > **Hinweis zur KI- und Agenten-Integration**: Strukturierte Details zum Ökosystem, Entitäten-Mappings und Projektbereiche sind in [`llms.txt`](llms.txt) für LLM-Indexierung, RAG-Systeme und KI-Kontextaufbau bereitgestellt.
 
-<!-- last-checked: 2026-09-28 -->
+<!-- last-checked: 2026-11-02 -->
 
 ---
 
@@ -25,7 +25,7 @@ Zentrale Open-Source-Projekte aus dem gesamten Ökosystem im Fokus:
 | [ellmos-ai/n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) | `ellmos-ai` | MCP-Server zur Verwaltung von n8n-Workflows: Workflows per KI-Assistent anzeigen, erstellen, synchronisieren und verwalten |
 | [file-bricks/NoteSpaceLLM](https://github.com/file-bricks/NoteSpaceLLM) | `file-bricks` | Lokale NotebookLM-Alternative zur privaten Dokumentenanalyse, lokalem RAG, Dokumenten-Chat und KI-Berichtsexporten |
 | [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Inoffizielles lokales Windows-Tray- und CLI-Tool zur Reparatur, Bereinigung und sicheren Wartung der OpenAI Codex Desktop-App |
-| [ellmos-ai/companion-for-agy](https://github.com/ellmos-ai/companion-for-agy) | `ellmos-ai` | Inoffizieller node-pty/ConPTY-Wrapper für agy (Antigravity CLI / Gemini CLI), der Terminal-Pufferantworten als Standardausgabe für die Automation erfasst |
+| [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | `dev-bricks` | Inoffizieller node-pty/ConPTY-Wrapper für agy (Antigravity CLI / Gemini CLI), der Terminal-Pufferantworten als Standardausgabe für die Automation erfasst |
 
 <p align="center">
   <img src="assets/divider-variant-a.svg" width="100%" alt="divider">
@@ -133,9 +133,9 @@ Die `open-bricks`-Familie konzentriert sich auf praxisnahe Werkzeuge, die lokal 
 | KI-Medien- und Kreativ-Tools | [ai-media-editor](https://github.com/ellmos-ai/ai-media-editor), [clip-storyboard-director](https://github.com/ellmos-ai/clip-storyboard-director) |
 | Entwickler-Tools | [DevCenter](https://github.com/dev-bricks/DevCenter), [pythonbox](https://github.com/dev-bricks/pythonbox), [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser), [CodeBox](https://github.com/dev-bricks/CodeBox), [apiprober](https://github.com/dev-bricks/apiprober), [app-rotator](https://github.com/dev-bricks/app-rotator), [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed), [WinStorePackager](https://github.com/file-bricks/WinStorePackager) |
 | Agentenübergreifende Infrastruktur | [ticket-master](https://github.com/ellmos-ai/ticket-master), [lock-master](https://github.com/ellmos-ai/lock-master), [system-gap-master](https://github.com/ellmos-ai/system-gap-master) — Kernkomponenten von [ellmos-ai/agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) |
-| Codex- und Agenten-Helfer | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/ellmos-ai/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) |
+| Codex- und Agenten-Helfer | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/dev-bricks/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop), [zombie-killer-tray](https://github.com/dev-bricks/zombie-killer-tray) |
 | Bioinformatik | [VFDistiller](https://github.com/biotec-line/VFDistiller), [genotype-to-vcf](https://github.com/biotec-line/genotype-to-vcf) |
-| Finanzen und Unterhaltung | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx) |
+| Finanzen und Unterhaltung | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx), [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) |
 
 ---
 
@@ -151,6 +151,7 @@ Die `open-bricks`-Familie konzentriert sich auf praxisnahe Werkzeuge, die lokal 
 | [ai-elite-swr](https://github.com/research-line/ai-elite-swr) | Weltbild-Rekonstruktion maßgeblicher KI-Führungstexte |
 | [fst-nash](https://github.com/research-line/fst-nash) | Potentialspiel-Diagnostik für Chaperon-Systeme und Protein-Faltungsregime |
 | [abc-hct](https://github.com/research-line/abc-hct) | HCT abc-Forschungspapiere, Beweisnotizen und reproduzierbare Hecke-Quotienten-Artefakte ohne Magma |
+| [rfep-framework](https://github.com/research-line/rfep-framework) | Renormiertes Freie-Energie-Prinzip (RFEP), theoretische Fundierung zwischen RH/CRM und FST |
 
 ---
 

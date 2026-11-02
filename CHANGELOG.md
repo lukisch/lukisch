@@ -2,7 +2,16 @@
 
 All notable changes to the `lukisch/lukisch` profile repository will be documented in this file.
 
-## [Unreleased] - 2026-09-28
+## [Unreleased] - 2026-11-02
+
+### Maintenance & Technical Hygiene
+- Live public owner readback on 2026-11-02 confirmed exactly five non-archived public repositories under `@lukisch` (`lukisch/lukisch`, `Awesome-LLM`, `awesome-mcp-servers`, `awesome-phone-call-agents`, `impressum`).
+- Fixed repository pointer for `companion-for-agy` to canonical `dev-bricks/companion-for-agy` across all profile documents (resolves broken `ellmos-ai/companion-for-agy` reference).
+- Synchronized profile map with recent ecosystem additions: `zombie-killer-tray` (dev-bricks), `KlangpultLight` (entertain-and-more), and `rfep-framework` (research-line).
+- Maintained 100% bilingual parity between `README.md` (EN) and `README_de.md` (DE).
+- Refreshed profile verification timestamps to `2026-11-02` across `README.md`, `README_de.md`, and `llms.txt`.
+
+## [1.2.0] - 2026-09-28
 
 ### Maintenance & Technical Hygiene
 - Integrated GitHub Action workflow `.github/workflows/profile-health.yml` and validation tool `tools/check_profile_health.py` for automated health and link validation.
