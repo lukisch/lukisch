@@ -5,7 +5,7 @@ Canonical profile:
 - Profile repository: https://github.com/lukisch/lukisch
 - ORCID: https://orcid.org/0009-0005-7296-1534
 - Legal notice: https://um-bruch.org/impressum/
-- Last checked: 2026-11-02
+- Last checked: 2026-12-06
 
 Short description:
 Lukas Geiger is an independent researcher and developer building local-first AI tools, Model Context Protocol servers, desktop software, and reproducible research code.
@@ -31,11 +31,18 @@ Main GitHub ecosystem:
 - entertain-and-more: Small games and AI-assisted entertainment experiments.
 - assistassets-ai: Local-first software assistants, desktop software with assistive functions, starting with FinancialProof for finance-oriented evidence review.
 - lukisch: Four direct public repositories: Awesome-LLM, awesome-mcp-servers, awesome-phone-call-agents, and impressum.
-- Public owner readback on 2026-11-02: five non-archived public repositories including this profile; private or unlisted repositories are omitted.
+- Public owner readback on 2026-12-06: five non-archived public repositories including this profile; private or unlisted repositories are omitted.
 
 Representative projects:
+- Open Ocean: https://github.com/ellmos-ai/open-ocean
+- BACH (curated edition of Ocean): https://github.com/ellmos-ai/bach
+- System GUI: https://github.com/ellmos-ai/ellmos-system-gui
+- Ocean Resources: https://github.com/ellmos-ai/ocean-resources
+- Scheduler: https://github.com/ellmos-ai/ellmos-scheduler
+- agents-heart: https://github.com/ellmos-ai/agents-heart
+- doc-keeper: https://github.com/ellmos-ai/doc-keeper
+- Tray Client: https://github.com/ellmos-ai/ellmos-tray
 - ellmos: https://github.com/ellmos-ai/ellmos
-- BACH: https://github.com/ellmos-ai/bach
 - ellmos FileCommander MCP: https://github.com/ellmos-ai/ellmos-filecommander-mcp
 - ellmos CodeCommander MCP: https://github.com/ellmos-ai/ellmos-codecommander-mcp
 - ellmos Clatcher MCP: https://github.com/ellmos-ai/ellmos-clatcher-mcp
@@ -58,6 +65,7 @@ Representative projects:
 - CloudLockFixer: https://github.com/file-bricks/CloudLockFixer
 - RSS-BOOK: https://github.com/file-bricks/RSS-BOOK
 - RSS-BOOKSTORE: https://github.com/file-bricks/RSS-BOOKSTORE
+- absorber: https://github.com/file-bricks/absorber
 - knowledgedigest: https://github.com/file-bricks/knowledgedigest
 - SoftwareCenter: https://github.com/file-bricks/SoftwareCenter
 - WinStorePackager: https://github.com/file-bricks/WinStorePackager
@@ -74,6 +82,11 @@ Representative projects:
 - companion-for-agy: https://github.com/dev-bricks/companion-for-agy
 - safe-start-for-codex: https://github.com/dev-bricks/safe-start-for-codex
 - zombie-killer-tray: https://github.com/dev-bricks/zombie-killer-tray
+- automation-master: https://github.com/dev-bricks/automation-master
+- githubbot-core: https://github.com/dev-bricks/githubbot-core
+- ticket-master: https://github.com/ellmos-ai/ticket-master
+- lock-master: https://github.com/ellmos-ai/lock-master
+- system-gap-master: https://github.com/ellmos-ai/system-gap-master
 - VFDistiller: https://github.com/biotec-line/VFDistiller
 - genotype-to-vcf: https://github.com/biotec-line/genotype-to-vcf
 - VerordnungsAmpel: https://github.com/um-bruch/verordnungsampel
@@ -83,7 +96,7 @@ Representative projects:
 - locuterra: https://github.com/um-bruch/locuterra
 - fst-nash: https://github.com/research-line/fst-nash
 - abc-hct: https://github.com/research-line/abc-hct
-- rfep-framework: https://github.com/research-line/rfep-framework
+- eth-dependency-atlas: https://github.com/research-line/eth-dependency-atlas
 - FinancialProof: https://github.com/assistassets-ai/FinancialProof
 - ChatAndChess: https://github.com/entertain-and-more/ChatAndChess
 - rpx: https://github.com/entertain-and-more/rpx

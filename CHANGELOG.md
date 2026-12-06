@@ -2,14 +2,14 @@
 
 All notable changes to the `lukisch/lukisch` profile repository will be documented in this file.
 
-## [Unreleased] - 2026-11-02
+## [Unreleased] - 2026-12-06
 
 ### Maintenance & Technical Hygiene
-- Live public owner readback on 2026-11-02 confirmed exactly five non-archived public repositories under `@lukisch` (`lukisch/lukisch`, `Awesome-LLM`, `awesome-mcp-servers`, `awesome-phone-call-agents`, `impressum`).
-- Fixed repository pointer for `companion-for-agy` to canonical `dev-bricks/companion-for-agy` across all profile documents (resolves broken `ellmos-ai/companion-for-agy` reference).
-- Synchronized profile map with recent ecosystem additions: `zombie-killer-tray` (dev-bricks), `KlangpultLight` (entertain-and-more), and `rfep-framework` (research-line).
-- Maintained 100% bilingual parity between `README.md` (EN) and `README_de.md` (DE).
-- Refreshed profile verification timestamps to `2026-11-02` across `README.md`, `README_de.md`, and `llms.txt`.
+- Live public ecosystem readback on 2026-12-06 across `@lukisch` and all 10 ecosystem organizations (`5` non-archived public direct `@lukisch` repositories; private and archived repositories excluded).
+- Integrated the newly published Open Ocean platform and core runtime ecosystem into `README.md`, `README_de.md`, and `llms.txt`: `ellmos-ai/open-ocean` (`Rinnsal ↔ BACH ↔ Meer`, with `BACH` positioned as a curated edition of Ocean), `ellmos-ai/ellmos-system-gui`, `ellmos-ai/ocean-resources`, `ellmos-ai/ellmos-scheduler`, `ellmos-ai/agents-heart`, `ellmos-ai/doc-keeper`, `ellmos-ai/ellmos-tray`, `dev-bricks/automation-master`, `dev-bricks/githubbot-core`, `file-bricks/absorber`, and `research-line/eth-dependency-atlas`.
+- Removed archived repository `research-line/rfep-framework` (`archived: true` on GitHub) from active profile listings.
+- Added `.gitignore` for Python/test/linter caches, extended `tools/check_profile_health.py` with offline checks for 100% EN/DE GitHub link parity and synchronized `last-checked` timestamps, and added unit tests in `tests/test_profile_health.py`.
+- Previously on 2026-11-02: fixed repository pointer for `companion-for-agy` to `dev-bricks/companion-for-agy` and added `zombie-killer-tray`, `KlangpultLight`, and earlier ecosystem updates.
 
 ## [1.2.0] - 2026-09-28
 

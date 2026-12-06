@@ -1,0 +1,16 @@
+# Python bytecode & test/lint caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest_temp/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments & OS metadata
+.venv/
+venv/
+.DS_Store
+Thumbs.db

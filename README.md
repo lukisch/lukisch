@@ -11,7 +11,7 @@ Use this profile as a map of the public GitHub ecosystem. For machine-readable c
 > [!NOTE]
 > **AI & Agent Integration Notice**: Machine-readable ecosystem details, entity mapping, and project scopes are structured in [`llms.txt`](llms.txt) for LLM indexing, RAG systems, and AI context assembly.
 
-<!-- last-checked: 2026-11-02 -->
+<!-- last-checked: 2026-12-06 -->
 
 ---
 
@@ -21,7 +21,8 @@ Core open-source projects highlighted from across the ecosystem:
 
 | Repository | Focus | Purpose & Description |
 |---|---|---|
-| [ellmos-ai/bach](https://github.com/ellmos-ai/bach) | `ellmos-ai` | Local-first text-based OS for LLM agents with SQLite memory, handlers, tools, MCP servers, scheduler and multi-agent orchestration |
+| [ellmos-ai/open-ocean](https://github.com/ellmos-ai/open-ocean) | `ellmos-ai` | Verifiable, local-first AI composition and cognitive operating-system platform (`Rinnsal ↔ BACH ↔ Meer`) with SHA-pinned manifests, transactional rollback, and zero-egress guarantees |
+| [ellmos-ai/bach](https://github.com/ellmos-ai/bach) | `ellmos-ai` | Curated everyday desktop and agent-OS edition of Ocean with SQLite memory, handlers, tools, MCP servers, scheduler, and multi-agent orchestration |
 | [ellmos-ai/n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) | `ellmos-ai` | MCP server for n8n workflow management: view, create, sync and manage n8n workflows via AI assistants |
 | [file-bricks/NoteSpaceLLM](https://github.com/file-bricks/NoteSpaceLLM) | `file-bricks` | Local NotebookLM alternative for private document analysis, local RAG, document chat and AI report exports |
 | [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Unofficial local Windows tray + CLI to repair, clean up and safely maintain the OpenAI Codex desktop app |
@@ -88,8 +89,15 @@ The `ellmos-ai` repositories are the core technical layer for local AI work: age
 
 | Project | Scope |
 |---|---|
+| [Open Ocean](https://github.com/ellmos-ai/open-ocean) | Public community cognitive-OS and module-composition platform (`Rinnsal ↔ BACH ↔ Meer`) with deterministic manifests, authority gates, and rollback |
+| [BACH](https://github.com/ellmos-ai/bach) | Curated personal cognitive-OS edition of Ocean with handlers, tools, skills, SQLite memory, and multi-agent workflows |
+| [System GUI](https://github.com/ellmos-ai/ellmos-system-gui) | Shared static web GUI artifact for Ocean and BACH with a version-pinned backend contract |
+| [Ocean Resources](https://github.com/ellmos-ai/ocean-resources) | Canonical RAM distributor, model runtime scheduler, Torch arbiter, and watchdog hysteresis for Ocean and BACH |
+| [Scheduler](https://github.com/ellmos-ai/ellmos-scheduler) | Local cron, interval, and scheduled task execution engine with deterministic lease discipline |
+| [agents-heart](https://github.com/ellmos-ai/agents-heart) | Canonical worker role contracts, assignment authorization, and profile lifecycle for Ocean and BACH |
+| [doc-keeper](https://github.com/ellmos-ai/doc-keeper) | Deterministic 3-cause documentation audit and terraforming engine for Ocean, BACH, and Git repositories |
+| [Tray Client](https://github.com/ellmos-ai/ellmos-tray) | Pluggable cross-platform system tray and desktop control client for Open Ocean and BACH |
 | [ellmos](https://github.com/ellmos-ai/ellmos) | Local-first LLM operating-system hub for BACH, Rinnsal, gardener, MCP servers, skills, and orchestration |
-| [BACH](https://github.com/ellmos-ai/bach) | Text-based LLM operating system with handlers, tools, skills, memory, and automation modules |
 | [ellmos FileCommander MCP](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP server for local filesystem, process, search, PDF, markdown, and session operations |
 | [ellmos CodeCommander MCP](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | MCP server for code analysis, AST inspection, import management, and project navigation |
 | [ellmos Clatcher MCP](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | MCP server for JSON repair, format conversion, duplicate detection, and batch operations |
@@ -127,12 +135,12 @@ The `open-bricks` family focuses on practical tools that run locally, keep user 
 |---|---|
 | File and data tools | [ExplorerPro](https://github.com/file-bricks/ExplorerPro), [ProFiler](https://github.com/file-bricks/ProFiler), [ProSync](https://github.com/file-bricks/ProSync), [SQLiteViewer](https://github.com/file-bricks/SQLiteViewer), [CloudLockFixer](https://github.com/file-bricks/CloudLockFixer) |
 | Knowledge, prompt, and software-library tools | [NoteSpaceLLM](https://github.com/file-bricks/NoteSpaceLLM), [promptboard](https://github.com/file-bricks/promptboard), [ProfiPrompt](https://github.com/file-bricks/ProfiPrompt), [knowledgedigest](https://github.com/file-bricks/knowledgedigest), [SoftwareCenter](https://github.com/file-bricks/SoftwareCenter), [LaunchBoards](https://github.com/file-bricks/LaunchBoards) |
-| Browser and clipboard tools | [RSS-BOOK](https://github.com/file-bricks/RSS-BOOK), [RSS-BOOKSTORE](https://github.com/file-bricks/RSS-BOOKSTORE), [AmpelClip](https://github.com/file-bricks/AmpelClip) |
+| Browser and clipboard tools | [RSS-BOOK](https://github.com/file-bricks/RSS-BOOK), [RSS-BOOKSTORE](https://github.com/file-bricks/RSS-BOOKSTORE), [AmpelClip](https://github.com/file-bricks/AmpelClip), [absorber](https://github.com/file-bricks/absorber) |
 | Document and mail tools | [DokuReader](https://github.com/doc-bricks/DokuReader), [DokuZen](https://github.com/doc-bricks/DokuZen), [PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr), [UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber), [UniversalMailCleaner](https://github.com/doc-bricks/UniversalMailCleaner), [UniversalInvoiceMail](https://github.com/doc-bricks/UniversalInvoiceMail), [MailProcessor](https://github.com/doc-bricks/MailProcessor) |
 | Reading and media tools | [CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown), [LitZentrum](https://github.com/doc-bricks/LitZentrum), [MediaBrain](https://github.com/doc-bricks/MediaBrain), [llm-note](https://github.com/doc-bricks/llm-note) |
 | AI media and creative tools | [ai-media-editor](https://github.com/ellmos-ai/ai-media-editor), [clip-storyboard-director](https://github.com/ellmos-ai/clip-storyboard-director) |
 | Developer tools | [DevCenter](https://github.com/dev-bricks/DevCenter), [pythonbox](https://github.com/dev-bricks/pythonbox), [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser), [CodeBox](https://github.com/dev-bricks/CodeBox), [apiprober](https://github.com/dev-bricks/apiprober), [app-rotator](https://github.com/dev-bricks/app-rotator), [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed), [WinStorePackager](https://github.com/file-bricks/WinStorePackager) |
-| Cross-agent infrastructure | [ticket-master](https://github.com/ellmos-ai/ticket-master), [lock-master](https://github.com/ellmos-ai/lock-master), [system-gap-master](https://github.com/ellmos-ai/system-gap-master) — core components of [ellmos-ai/agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) |
+| Cross-agent infrastructure | [ticket-master](https://github.com/ellmos-ai/ticket-master), [lock-master](https://github.com/ellmos-ai/lock-master), [system-gap-master](https://github.com/ellmos-ai/system-gap-master), [automation-master](https://github.com/dev-bricks/automation-master), [githubbot-core](https://github.com/dev-bricks/githubbot-core) — core components of [ellmos-ai/agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) |
 | Codex and agent helper tools | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/dev-bricks/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop), [zombie-killer-tray](https://github.com/dev-bricks/zombie-killer-tray) |
 | Bioinformatics | [VFDistiller](https://github.com/biotec-line/VFDistiller), [genotype-to-vcf](https://github.com/biotec-line/genotype-to-vcf) |
 | Finance and entertainment | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx), [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) |
@@ -151,7 +159,7 @@ The `open-bricks` family focuses on practical tools that run locally, keep user 
 | [ai-elite-swr](https://github.com/research-line/ai-elite-swr) | Worldview reconstruction of AI leadership texts |
 | [fst-nash](https://github.com/research-line/fst-nash) | Potential-game diagnostics for chaperone systems and protein-folding regimes |
 | [abc-hct](https://github.com/research-line/abc-hct) | HCT abc research papers, proof notes, and reproducible no-Magma Hecke quotient artifacts |
-| [rfep-framework](https://github.com/research-line/rfep-framework) | Renormalized Free-Energy Principle (RFEP), theoretical foundation bridging RH/CRM to FST |
+| [eth-dependency-atlas](https://github.com/research-line/eth-dependency-atlas) | Living open dataset mapping conditional fine-grained complexity results (ETH/SETH/Gap-ETH/#ETH, 3SUM, APSP) and barrier resilience |
 
 ---
 
