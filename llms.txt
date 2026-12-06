@@ -34,26 +34,26 @@ Main GitHub ecosystem:
 - Public owner readback on 2026-11-02: five non-archived public repositories including this profile; private or unlisted repositories are omitted.
 
 Representative projects:
-- ellmos: https://github.com/ellmos-ai/ellmos
+- ellmos: https://github.com/open201miles/mile201
 - BACH: https://github.com/ellmos-ai/bach
-- ellmos FileCommander MCP: https://github.com/ellmos-ai/ellmos-filecommander-mcp
-- ellmos CodeCommander MCP: https://github.com/ellmos-ai/ellmos-codecommander-mcp
-- ellmos Clatcher MCP: https://github.com/ellmos-ai/ellmos-clatcher-mcp
-- ellmos Homebase MCP: https://github.com/ellmos-ai/ellmos-homebase-mcp
-- ellmos ServerCommander MCP: https://github.com/ellmos-ai/ellmos-servercommander-mcp
-- ellmos ControlCenter MCP: https://github.com/ellmos-ai/ellmos-controlcenter-mcp
-- n8n Manager MCP: https://github.com/ellmos-ai/n8n-manager-mcp
-- n8n Workflow Manager: https://github.com/ellmos-ai/n8n-workflow-manager
+- ellmos FileCommander MCP: https://github.com/open201miles/filecommander-mcp
+- ellmos CodeCommander MCP: https://github.com/open201miles/codecommander-mcp
+- ellmos Clatcher MCP: https://github.com/open201miles/clatcher-mcp
+- ellmos Homebase MCP: https://github.com/open201miles/homebase-mcp
+- ellmos ServerCommander MCP: https://github.com/open201miles/servercommander-mcp
+- ellmos ControlCenter MCP: https://github.com/open201miles/controlcenter-mcp
+- n8n Manager MCP: https://github.com/open201miles/n8n-manager-mcp
+- n8n Workflow Manager: https://github.com/open201miles/n8n-workflow-manager
 - rinnsal: https://github.com/ellmos-ai/rinnsal
-- gardener: https://github.com/ellmos-ai/gardener
-- MarbleRun: https://github.com/ellmos-ai/MarbleRun
-- ellmos-tests: https://github.com/ellmos-ai/ellmos-tests
-- skills: https://github.com/ellmos-ai/skills
-- USMC: https://github.com/ellmos-ai/usmc
-- swarm_ai: https://github.com/ellmos-ai/swarm_ai
-- clutch: https://github.com/ellmos-ai/clutch
-- ellmos-stack: https://github.com/ellmos-ai/ellmos-stack
-- task-master: https://github.com/ellmos-ai/task-master
+- gardener: https://github.com/open201miles/gardener
+- MarbleRun: https://github.com/open201miles/marblerun
+- ellmos-tests: https://github.com/open201miles/201miles-tests
+- skills: https://github.com/open201miles/skills
+- USMC: https://github.com/open201miles/usmc
+- swarm_ai: https://github.com/open201miles/swarm_ai
+- clutch: https://github.com/open201miles/clutch
+- ellmos-stack: https://github.com/open201miles/201miles-stack
+- task-master: https://github.com/open201miles/task-master
 - ExplorerPro: https://github.com/file-bricks/ExplorerPro
 - CloudLockFixer: https://github.com/file-bricks/CloudLockFixer
 - RSS-BOOK: https://github.com/file-bricks/RSS-BOOK
