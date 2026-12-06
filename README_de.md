@@ -22,7 +22,7 @@ Zentrale Open-Source-Projekte aus dem gesamten Ökosystem im Fokus:
 | Repository | Fokus | Zweck & Beschreibung |
 |---|---|---|
 | [ellmos-ai/bach](https://github.com/ellmos-ai/bach) | `ellmos-ai` | Lokal-zentriertes textbasiertes Betriebssystem für KI-Agenten mit SQLite-Gedächtnis, Handlern, Werkzeugen, MCP-Servern, Scheduler und Multi-Agenten-Orchestrierung |
-| [ellmos-ai/n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) | `ellmos-ai` | MCP-Server zur Verwaltung von n8n-Workflows: Workflows per KI-Assistent anzeigen, erstellen, synchronisieren und verwalten |
+| [open201miles/n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) | `ellmos-ai` | MCP-Server zur Verwaltung von n8n-Workflows: Workflows per KI-Assistent anzeigen, erstellen, synchronisieren und verwalten |
 | [file-bricks/NoteSpaceLLM](https://github.com/file-bricks/NoteSpaceLLM) | `file-bricks` | Lokale NotebookLM-Alternative zur privaten Dokumentenanalyse, lokalem RAG, Dokumenten-Chat und KI-Berichtsexporten |
 | [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Inoffizielles lokales Windows-Tray- und CLI-Tool zur Reparatur, Bereinigung und sicheren Wartung der OpenAI Codex Desktop-App |
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | `dev-bricks` | Inoffizieller node-pty/ConPTY-Wrapper für agy (Antigravity CLI / Gemini CLI), der Terminal-Pufferantworten als Standardausgabe für die Automation erfasst |
@@ -88,32 +88,32 @@ Die `ellmos-ai`-Repositories bilden das technische Fundament für lokale KI-Arbe
 
 | Projekt | Bereich & Fokus |
 |---|---|
-| [ellmos](https://github.com/ellmos-ai/ellmos) | Lokal-zentrierter LLM-Betriebssystem-Hub für BACH, Rinnsal, gardener, MCP-Server, Skills und Orchestrierung |
+| [ellmos](https://github.com/open201miles/mile201) | Lokal-zentrierter LLM-Betriebssystem-Hub für BACH, Rinnsal, gardener, MCP-Server, Skills und Orchestrierung |
 | [BACH](https://github.com/ellmos-ai/bach) | Textbasiertes LLM-Betriebssystem mit Handlern, Werkzeugen, Skills, Gedächtnis und Automationsmodulen |
-| [ellmos FileCommander MCP](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP-Server für lokale Dateisystem-, Prozess-, Such-, PDF-, Markdown- und Sitzungsoperationen |
-| [ellmos CodeCommander MCP](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | MCP-Server für Code-Analyse, AST-Inspektion, Import-Management und Projekt-Navigation |
-| [ellmos Clatcher MCP](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | MCP-Server für JSON-Reparatur, Formatkonvertierung, Duplikaterkennung und Stapeloperationen |
-| [ellmos Homebase MCP](https://github.com/ellmos-ai/ellmos-homebase-mcp) | MCP-Server für lokale LLM-Orchestrierung, Gedächtnis, Routing, API-Discovery und Automation |
-| [ellmos ServerCommander MCP](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | MCP-Server für Server-Health-Checks, Log-Analysen, Dry-Run-Deploy-Manifeste und Mail-Diagnosen |
-| [ellmos ControlCenter MCP](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP-Control-Plane für lokale Server-Erkennung, Profil-Management, Fähigkeits-Bundles und Policy-Audits |
-| [n8n Manager MCP](https://github.com/ellmos-ai/n8n-manager-mcp) | MCP-Server zur Inspektion und Verwaltung von n8n-Workflows |
-| [n8n Workflow Manager](https://github.com/ellmos-ai/n8n-workflow-manager) | Lokaler n8n-Workflow-Manager mit visuellem Graphen-Viewer, REST-API, CLI und Multi-Server-Synchronisation |
+| [ellmos FileCommander MCP](https://github.com/open201miles/filecommander-mcp) | MCP-Server für lokale Dateisystem-, Prozess-, Such-, PDF-, Markdown- und Sitzungsoperationen |
+| [ellmos CodeCommander MCP](https://github.com/open201miles/codecommander-mcp) | MCP-Server für Code-Analyse, AST-Inspektion, Import-Management und Projekt-Navigation |
+| [ellmos Clatcher MCP](https://github.com/open201miles/clatcher-mcp) | MCP-Server für JSON-Reparatur, Formatkonvertierung, Duplikaterkennung und Stapeloperationen |
+| [ellmos Homebase MCP](https://github.com/open201miles/homebase-mcp) | MCP-Server für lokale LLM-Orchestrierung, Gedächtnis, Routing, API-Discovery und Automation |
+| [ellmos ServerCommander MCP](https://github.com/open201miles/servercommander-mcp) | MCP-Server für Server-Health-Checks, Log-Analysen, Dry-Run-Deploy-Manifeste und Mail-Diagnosen |
+| [ellmos ControlCenter MCP](https://github.com/open201miles/controlcenter-mcp) | MCP-Control-Plane für lokale Server-Erkennung, Profil-Management, Fähigkeits-Bundles und Policy-Audits |
+| [n8n Manager MCP](https://github.com/open201miles/n8n-manager-mcp) | MCP-Server zur Inspektion und Verwaltung von n8n-Workflows |
+| [n8n Workflow Manager](https://github.com/open201miles/n8n-workflow-manager) | Lokaler n8n-Workflow-Manager mit visuellem Graphen-Viewer, REST-API, CLI und Multi-Server-Synchronisation |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | Leichtgewichtige lokale Agenten-Infrastruktur für SQLite-Gedächtnis, Tasks, Konnektoren und Ketten-Automation |
-| [gardener](https://github.com/ellmos-ai/gardener) | LLM-natives SQLite-Betriebssystem-Experiment mit durchsuchbaren Gedächtnis- und Task-Datenbanken |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Lokale Claude-Code-Automatisierung für autonome LLM-Agentenketten |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | Evaluierungs-Framework für SKILL.md-basierte LLM-Betriebssysteme und Agenten-Hubs |
-| [skills](https://github.com/ellmos-ai/skills) | Portable SKILL.md-Bibliothek für Claude Code, Codex-kompatible Agenten, BACH und lokale LLM-Workflows |
-| [USMC](https://github.com/ellmos-ai/usmc) | United Shared Memory Client: lokales SQLite-Gedächtnis für LLM-Agenten |
-| [swarm_ai](https://github.com/ellmos-ai/swarm_ai) | Lokal-zentriertes Python-Toolkit für parallele Claude- und LLM-Agenten-Orchestrierung: Consensus-Voting, Stigmergie, Boss-Worker-Schwärme und Benchmarks |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Modellagnostischer Computer-Use-Kern: ein Agent-Loop für Claude, OpenAI CUA und Mock-Backend mit zentralem Sicherheitsgate ([MCP Launcher](https://github.com/ellmos-ai/open-compute-mcp)) |
-| [ellmos Blender-Use MCP](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | MCP-Server für headless Blender-Asset-QA: Hintergrund-Skriptausführung und FBX-Reimport-Verifikation |
-| [build-your-users-mind](https://github.com/ellmos-ai/build-your-users-mind) | Anleitung für Agenten zum Aufbau eines selbstverbessernden Theory-of-Mind-Nutzermodells aus Interaktionsprotokollen |
-| [system-auditor](https://github.com/ellmos-ai/system-auditor) | Evidenzbasierte System-Audits über mehrere Rechner mit Meta-Audit-Bündelung und Aggregationsleiter |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | Evidenzgestützte Systemkarten für Funktionen, Träger, Einstiegspunkte und Architekturdrift |
-| [project-docs-template](https://github.com/ellmos-ai/project-docs-template) | Agenten-bereite Projektdokumentations-Vorlage mit START/STATE/TODO/DONE und LLM-freundlichem Projektgedächtnis |
-| [clutch](https://github.com/ellmos-ai/clutch) | Provider-neutrales LLM-Routing, Budget-Tracking und Orchestrierungs-Helfer |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | Selbstgehosteter KI-Stack rund um Ollama, n8n, Gedächtnis und Wissenswerkzeuge |
-| [task-master](https://github.com/ellmos-ai/task-master) | Eigenständiges SQLite-Task-Management-Modul für Agenten-Workflows |
+| [gardener](https://github.com/open201miles/gardener) | LLM-natives SQLite-Betriebssystem-Experiment mit durchsuchbaren Gedächtnis- und Task-Datenbanken |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Lokale Claude-Code-Automatisierung für autonome LLM-Agentenketten |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | Evaluierungs-Framework für SKILL.md-basierte LLM-Betriebssysteme und Agenten-Hubs |
+| [skills](https://github.com/open201miles/skills) | Portable SKILL.md-Bibliothek für Claude Code, Codex-kompatible Agenten, BACH und lokale LLM-Workflows |
+| [USMC](https://github.com/open201miles/usmc) | United Shared Memory Client: lokales SQLite-Gedächtnis für LLM-Agenten |
+| [swarm_ai](https://github.com/open201miles/swarm_ai) | Lokal-zentriertes Python-Toolkit für parallele Claude- und LLM-Agenten-Orchestrierung: Consensus-Voting, Stigmergie, Boss-Worker-Schwärme und Benchmarks |
+| [open-compute](https://github.com/open201miles/open-compute) | Modellagnostischer Computer-Use-Kern: ein Agent-Loop für Claude, OpenAI CUA und Mock-Backend mit zentralem Sicherheitsgate ([MCP Launcher](https://github.com/open201miles/open-compute-mcp)) |
+| [ellmos Blender-Use MCP](https://github.com/open201miles/blender-use-mcp) | MCP-Server für headless Blender-Asset-QA: Hintergrund-Skriptausführung und FBX-Reimport-Verifikation |
+| [build-your-users-mind](https://github.com/open201miles/build-your-users-mind) | Anleitung für Agenten zum Aufbau eines selbstverbessernden Theory-of-Mind-Nutzermodells aus Interaktionsprotokollen |
+| [system-auditor](https://github.com/open201miles/system-auditor) | Evidenzbasierte System-Audits über mehrere Rechner mit Meta-Audit-Bündelung und Aggregationsleiter |
+| [system-explorer](https://github.com/open201miles/system-explorer) | Evidenzgestützte Systemkarten für Funktionen, Träger, Einstiegspunkte und Architekturdrift |
+| [project-docs-template](https://github.com/open201miles/project-docs-template) | Agenten-bereite Projektdokumentations-Vorlage mit START/STATE/TODO/DONE und LLM-freundlichem Projektgedächtnis |
+| [clutch](https://github.com/open201miles/clutch) | Provider-neutrales LLM-Routing, Budget-Tracking und Orchestrierungs-Helfer |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | Selbstgehosteter KI-Stack rund um Ollama, n8n, Gedächtnis und Wissenswerkzeuge |
+| [task-master](https://github.com/open201miles/task-master) | Eigenständiges SQLite-Task-Management-Modul für Agenten-Workflows |
 
 <p align="center">
   <img src="assets/divider-variant-a.svg" width="100%" alt="divider">
@@ -130,9 +130,9 @@ Die `open-bricks`-Familie konzentriert sich auf praxisnahe Werkzeuge, die lokal 
 | Browser- und Zwischenablage-Tools | [RSS-BOOK](https://github.com/file-bricks/RSS-BOOK), [RSS-BOOKSTORE](https://github.com/file-bricks/RSS-BOOKSTORE), [AmpelClip](https://github.com/file-bricks/AmpelClip) |
 | Dokumenten- und E-Mail-Tools | [DokuReader](https://github.com/doc-bricks/DokuReader), [DokuZen](https://github.com/doc-bricks/DokuZen), [PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr), [UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber), [UniversalMailCleaner](https://github.com/doc-bricks/UniversalMailCleaner), [UniversalInvoiceMail](https://github.com/doc-bricks/UniversalInvoiceMail), [MailProcessor](https://github.com/doc-bricks/MailProcessor) |
 | Lese- und Medienwerkzeuge | [CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown), [LitZentrum](https://github.com/doc-bricks/LitZentrum), [MediaBrain](https://github.com/doc-bricks/MediaBrain), [llm-note](https://github.com/doc-bricks/llm-note) |
-| KI-Medien- und Kreativ-Tools | [ai-media-editor](https://github.com/ellmos-ai/ai-media-editor), [clip-storyboard-director](https://github.com/ellmos-ai/clip-storyboard-director) |
+| KI-Medien- und Kreativ-Tools | [ai-media-editor](https://github.com/open201miles/ai-media-editor), [clip-storyboard-director](https://github.com/open201miles/clip-storyboard-director) |
 | Entwickler-Tools | [DevCenter](https://github.com/dev-bricks/DevCenter), [pythonbox](https://github.com/dev-bricks/pythonbox), [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser), [CodeBox](https://github.com/dev-bricks/CodeBox), [apiprober](https://github.com/dev-bricks/apiprober), [app-rotator](https://github.com/dev-bricks/app-rotator), [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed), [WinStorePackager](https://github.com/file-bricks/WinStorePackager) |
-| Agentenübergreifende Infrastruktur | [ticket-master](https://github.com/ellmos-ai/ticket-master), [lock-master](https://github.com/ellmos-ai/lock-master), [system-gap-master](https://github.com/ellmos-ai/system-gap-master) — Kernkomponenten von [ellmos-ai/agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) |
+| Agentenübergreifende Infrastruktur | [ticket-master](https://github.com/open201miles/ticket-master), [lock-master](https://github.com/open201miles/lock-master), [system-gap-master](https://github.com/open201miles/system-gap-master) — Kernkomponenten von [open201miles/agent-ops-stack](https://github.com/open201miles/agent-ops-stack) |
 | Codex- und Agenten-Helfer | [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex), [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex), [companion-for-agy](https://github.com/dev-bricks/companion-for-agy), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop), [zombie-killer-tray](https://github.com/dev-bricks/zombie-killer-tray) |
 | Bioinformatik | [VFDistiller](https://github.com/biotec-line/VFDistiller), [genotype-to-vcf](https://github.com/biotec-line/genotype-to-vcf) |
 | Finanzen und Unterhaltung | [FinancialProof](https://github.com/assistassets-ai/FinancialProof), [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess), [rpx](https://github.com/entertain-and-more/rpx), [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) |
