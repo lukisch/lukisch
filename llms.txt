@@ -56,7 +56,6 @@ Representative public projects:
 - VFDistiller: https://github.com/research-line/VFDistiller
 - ChatAndChess: https://github.com/entertain-and-more/ChatAndChess
 - rpx: https://github.com/entertain-and-more/rpx
-- KlangpultLight: https://github.com/entertain-and-more/KlangpultLight
 - verordnungsampel: https://github.com/um-bruch/verordnungsampel
 - locuterra: https://github.com/um-bruch/locuterra
 
